@@ -1,0 +1,2 @@
+prompt 1: Tạo cho tôi một mảng 2 chiều 5x10 chứa các giá trị 0 và 1 ngẫu nhiên
+prompt 2: Giả sử rạp phim của tôi có kích thước 5x10 (index từ 0-4). Hãy đưa ra 5 test cases để cố tình làm crash hàm bookSeat(row, col) của tôi, ví dụ như truyền số âm hoặc số quá lớn
