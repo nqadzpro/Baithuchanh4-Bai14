@@ -51,7 +51,7 @@ bookSeat(1, 99);// sai cột
 bookSeat("1", 2);// sai kiểu dữ liệu
 bookSeat(1.5, 2);// không phải số nguyên
 bookSeat(null, 2);// null
-bookSeat(undefined, 2);
+bookSeat(undefined, 2);// undefined
 console.log("Danh sách ghế");
 console.log(cinemaSeats);
 addCustomerToWaitlist("PhamVanF");
